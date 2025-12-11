@@ -6,6 +6,7 @@ namespace Task2
 {
     internal static class TimeDisplayer
     {
+        //
         public static async Task DisplayCurrentTimeAsync()
         {
             await Task.Run(() =>
