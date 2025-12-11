@@ -22,7 +22,7 @@ namespace WFAsyncAssign
 
                     ProcessDirectoryAsync(selectedPath);
                 }
-            }
+            }//
         }
         private Task ProcessDirectoryAsync(string path)
         {
